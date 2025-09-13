@@ -1,0 +1,9 @@
+requests
+email-validator
+dnspython
+streamlit
+python-dotenv
+beautifulsoup4
+pandas
+PyGithub
+sqlalchemy
